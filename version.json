@@ -1,10 +1,10 @@
 {
-  "version": "2.0.0",
-  "name": "MoGraph Tool (2.0 + 1.0 Classic)",
+  "version": "2.1.0",
+  "name": "MoGraph Tool 2.1 (2.0 Studio + 1.0 Classic)",
   "packageUrl": "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/MoGraphMerge_Update.zip",
   "zxpUrl": "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/MoGraphMerge.zxp",
   "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/MoGraphMerge_Update.zip",
   "backupZxpUrl": "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/MoGraphMerge.zxp",
-  "updateUrl": "https://github.com/Kairesh/MoGraphMerge.Updates/releases/latest",
-  "releaseNotes": "v2.0.0 Unified Dual-Panel Release (MoGraph Tool 2.0 + 1.0 Classic):\n• Unified [1.0 | 2.0] header switcher & side-by-side CEP panel support.\n• Synced Theme & Density popover (XS-XL UI Size, 4 Glass Materials, Ambient Glow, Accent Color).\n• Full synced Settings modal (General, Theme & Style, and In-Plugin Updater).\n• Cryptographically signed ZXP installer and automatic OTA self-update feed."
+  "updateUrl": "https://github.com/Kairesh/MoGraphMerge.Updates/tags",
+  "releaseNotes": "v2.1.0 Fusion Studio Release (MoGraph Tool 2.0 + 1.0 Classic):\n• New Native SafeFrame Zone tab (TikTok, IG Reels, YT Shorts, Snapchat + Realistic/Clean modes + 9 color themes + Guide toggle).\n• New Auto Captions SRT tab (.srt/.vtt/.txt/.json importer, inline editor, multi/single keyframed tracks, saved caption presets).\n• New Motion Pro + Align & Distribute tab (Selection/Comp align & distribute, Sequencer, Easy Keyframes, Easings Manager, 3x3 Anchor Point, Shape Selector, Color Palette, 23 actions, custom Expression/JSX gallery).\n• Settings: Categorized Saved Presets Manager & customizable Tab Order + Startup Section (2.0 vs 1.0).\n• Multi-panel Pop-Out Launcher with isolated child windows & independent per-panel themes.\n• Manual Update Tester (Test Update Popup) and live GitHub Reinstall controls."
 }
