@@ -1,10 +1,10 @@
 {
-    "zxpUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/MoGraphMerge.zxp",
-    "version":  "2.1.1",
-    "releaseNotes":  "v2.1.1 Polish \u0026 Font Tree Upgrade:\n• Replaced native Windows select menus across 2.0 \u0026 1.0 with dark AMOLED/Glass custom dropdowns (no more unreadable white-on-white dropdowns).\n• Auto Captions SRT: Removed the 250-font cap so all installed AE fonts load, grouped under collapsible \u0027\u003e\u0027 Family Accordions.\n• Auto Captions SRT: Removed default Demo SRT cleanly and fixed saving \u0026 restoring custom Caption Style presets across restarts.",
-    "packageUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/MoGraphMerge_Update.zip",
-    "name":  "MoGraph Tool 2.1.1 (2.0 Studio + 1.0 Classic)",
-    "updateUrl":  "https://github.com/Kairesh/MoGraphMerge.Updates/tags",
-    "backupZxpUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/MoGraphMerge.zxp",
-    "backupPackageUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/MoGraphMerge_Update.zip"
+  "version": "2.1.2",
+  "name": "MoGraph Tool 2.1.2 (2.0 Studio + 1.0 Classic)",
+  "packageUrl": "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/MoGraphMerge_Update.zip",
+  "zxpUrl": "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/MoGraphMerge.zxp",
+  "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/MoGraphMerge_Update.zip",
+  "backupZxpUrl": "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/MoGraphMerge.zxp",
+  "updateUrl": "https://github.com/Kairesh/MoGraphMerge.Updates/tags",
+  "releaseNotes": "v2.1.2 Low-End PC Optimization & Auto Captions Fix:\n• Auto Captions SRT: Text layers now save cleanly using normal caption text names instead of adding the \"Cap 1: / Cap 2:\" number prefix.\n• Low-End PC Optimization (Settings > General): Added RAM Saver Mode to disable heavy glass blur, ambient glow, and background animations + reduce idle polling.\n• Clear Cache & Auto-Clear Limit (Settings > General): Added one-click Clear Cache Now (purges AE memory/temp caches) and configurable Auto-Clear Cache interval (15m / 30m / 1h / 2h) while keeping all saved presets, styles, favorites & folders 100% safe."
 }
