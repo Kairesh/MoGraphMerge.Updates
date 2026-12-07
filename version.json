@@ -1,11 +1,11 @@
 {
-  "version": "2.1.3",
-  "name": "Rasgulla 2.1.3 (2.0 Studio + 1.0 Classic)",
+  "version": "2.1.4",
+  "name": "Rasgulla 2.1.4 (2.0 Studio + 1.0 Classic)",
   "packageUrl": "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/Rasgulla_Update.zip",
   "zxpUrl": "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/Rasgulla.zxp",
   "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/Rasgulla_Update.zip",
   "backupZxpUrl": "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/Rasgulla.zxp",
   "updateUrl": "https://github.com/Kairesh/MoGraphMerge.Updates/tags",
   "discordUrl": "",
-  "releaseNotes": "v2.1.3 Official Rebrand — Welcome to Rasgulla!\n• Full Plugin Rebrand: Renamed plugin, Extension menus (Rasgulla 2.0 & Rasgulla 1.0), Settings Author (Rasgulla), and package files (Rasgulla.zxp).\n• Discord Server Slot (Settings > General): Added a clean Discord community card in both 2.0 Studio & 1.0 Classic settings (invite link coming soon).\n• Includes all v2.1.2 upgrades: Normal Auto Captions text layer names, Low-End PC RAM Saver Mode, Safe Cache Cleaner & Auto-Clear Limit.\n• Note: Restart After Effects / Premiere Pro once after updating so Window > Extensions refreshes to Rasgulla 2.0 & Rasgulla 1.0."
+  "releaseNotes": "v2.1.4 True Low-End PC RAM Saver & Click-Only Previews:\n• Fixed RAM Saver Lag: Eliminated Chromium universal CSS style-recalculation overhead and GPU blur readbacks for instant responsiveness.\n• Pure AMOLED Override: Enabling RAM Saver Mode automatically pauses Glass Materials and Ambient Gradients, switching cleanly to pure #000000 AMOLED while keeping your chosen custom accent color.\n• Hover-Off / Click-to-Preview: Stops continuous card hover animations and background loops; animations play smoothly only when clicked or replayed.\n• Includes all Rasgulla v2.1.3 rebrand & Discord card updates."
 }
