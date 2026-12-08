@@ -1,11 +1,11 @@
-{
-  "version": "2.1.4",
-  "name": "Rasgulla 2.1.4 (2.0 Studio + 1.0 Classic)",
-  "packageUrl": "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/Rasgulla_Update.zip",
-  "zxpUrl": "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/Rasgulla.zxp",
-  "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/Rasgulla_Update.zip",
-  "backupZxpUrl": "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/Rasgulla.zxp",
-  "updateUrl": "https://github.com/Kairesh/MoGraphMerge.Updates/tags",
-  "discordUrl": "",
-  "releaseNotes": "v2.1.4 True Low-End PC RAM Saver & Click-Only Previews:\n• Fixed RAM Saver Lag: Eliminated Chromium universal CSS style-recalculation overhead and GPU blur readbacks for instant responsiveness.\n• Pure AMOLED Override: Enabling RAM Saver Mode automatically pauses Glass Materials and Ambient Gradients, switching cleanly to pure #000000 AMOLED while keeping your chosen custom accent color.\n• Hover-Off / Click-to-Preview: Stops continuous card hover animations and background loops; animations play smoothly only when clicked or replayed.\n• Includes all Rasgulla v2.1.3 rebrand & Discord card updates."
+﻿{
+    "version":  "2.2.0",
+    "name":  "Rasgulla 2.2.0 (2.0 Studio + 1.0 Classic)",
+    "packageUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/Rasgulla_Update.zip",
+    "zxpUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/Rasgulla.zxp",
+    "backupPackageUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/Rasgulla_Update.zip",
+    "backupZxpUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/Rasgulla.zxp",
+    "updateUrl":  "https://github.com/Kairesh/MoGraphMerge.Updates/tags",
+    "discordUrl":  "",
+    "releaseNotes":  "v2.2.0 Colors Studio, Trim Pack, Hold-Drag Workspaces \u0026 Caption Animations:\n• Colors \u0026 Animated Gradient Studio (COLORS tab): 150+ curated palettes \u0026 mesh gradients, Custom Builder, Grab Colors from AE, Linked Palette Control Rig, and customizable Animated Gradient BG (Orbit, Wave, Drift, Pulse, Swirl + Speed, Loops, Spread, Blend, Jitter, Blur \u0026 Grain).\n• AE/PR Pro Color Picker \u0026 File Explorer: Interactive cursor-drag SV/Hue color picker with #HEX \u0026 RGB everywhere, plus modern AE/PR Explorer \u0026 Dark File Browser dialogs.\n• Motion Pro Upgrades: Trim Pack Studio (Trim, Middle, Divide, Trace, Midtrace, H/V Lines, Reverse Path, Selectable Lines), Gradient Bounds Lock/Unlock, 3-5 Named Workspaces, and Android-style Hold \u0026 Drag layout customization (in Motion Pro \u0026 Settings \u003e Tabs \u0026 Launch).\n• PR SFX Track Routing: Auto Free Track, A1-A6+ multi-track priority, overlap detection \u0026 automatic new audio track creation.\n• Captions Enhancements: Global Add Animations popup modal (36 text animations), Per-Caption Edit toggle (per-row color \u0026 animation overrides), plus Selected PR Graphic Clips Batch Animator."
 }
