@@ -1,11 +1,11 @@
 {
-    "version":  "2.6.1",
-    "name":  "Rasgulla 2.6.1 (2.0 Studio + 1.0 Classic)",
+    "version":  "2.6.2",
+    "name":  "Rasgulla 2.6.2 (2.0 Studio + 1.0 Classic)",
     "packageUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/Rasgulla_Update.zip",
     "zxpUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/Rasgulla.zxp",
     "backupPackageUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/Rasgulla_Update.zip",
     "backupZxpUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/Rasgulla.zxp",
     "updateUrl":  "https://github.com/Kairesh/MoGraphMerge.Updates/tags",
     "discordUrl":  "",
-    "releaseNotes":  "v2.6.1 Exact 53 AE Blueprint Titles + Unified Text+Titles Toggle:\n- Exact 53-Preset AE Blueprint Engine: Extracted active Text layers, Text Animators, Expression Selectors, keyframes, Bezier easings, Layer Styles, 3D Extrusion, and Effect parameters directly into a compact 226 KB JSON blueprint (zero .mp4 video bloat, zero unused texture bloat).\n- True Multi-Layer Card \u0026 Inspector Previews: Triple Elegant, Old Money, Smooth Opacity, Blue \u0026 Orange, 3D Text, Warp Morph \u0026 VHS cards render exact multi-line layouts, fonts, gradients, glows \u0026 hover-only zero-lag animations.\n- New Settings -\u003e Tabs \u0026 Launch Toggle: Added Text Animations + Titles switch to merge both libraries cleanly inside the single Text tab or keep Titles standalone.\n- Pro Transitions \u0026 FX: Keeps all 33 Transitions (+9 3D \u0026 Optics) and 24 FX (+8 Stylize \u0026 Color) across AE \u0026 Premiere Pro."
+    "releaseNotes":  "v2.6.2 Exact AE 53/53 Verified Titles + Per-Character Previews + Hot-Reload Fix:\n- Fixed Title Blueprint Loading \u0026 TextDocument Font/Size Parity in AE: In-flight single-preset blueprint delivery + read-only TextDocument fix verified across all 53/53 presets inside After Effects 2027 (0 errors, 0 font mismatches).\n- Removed False Light Sweep: 40 presets whose original .aep had Sweep Intensity = 0 now accurately show 0% sweep; only the 13 presets with non-zero sweep enable it.\n- True Per-Character / Multi-Layer UI Previews: Smooth Up, Rebote, Old Money, Triple Elegant, 3D Text \u0026 all 53 cards animate per-character/layer stagger \u0026 bounce faithfully while selected or hovered with near-zero RAM.\n- Fixed In-Plugin ExtendScript Hot-Reload + Text Animations \u0026 Titles Merge Toggle."
 }
