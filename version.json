@@ -1,11 +1,11 @@
 {
-    "version":  "2.5.0",
-    "name":  "Rasgulla 2.5.0 (2.0 Studio + 1.0 Classic)",
+    "version":  "2.6.0",
+    "name":  "Rasgulla 2.6.0 (2.0 Studio + 1.0 Classic)",
     "packageUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/Rasgulla_Update.zip",
     "zxpUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/Rasgulla.zxp",
     "backupPackageUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/Rasgulla_Update.zip",
     "backupZxpUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/Rasgulla.zxp",
     "updateUrl":  "https://github.com/Kairesh/MoGraphMerge.Updates/tags",
     "discordUrl":  "",
-    "releaseNotes":  "v2.5.0 Universal Low-RAM \u0026 60fps UI Performance Overhaul (Fast on Every PC Without RAM Saver):\n• Eliminated Scroll/Tab-Switch GPU Memory Bloat: Removed heavy per-card backdrop-filter offscreen texture allocation across all scrollable grids (keeping crisp glass visuals on fixed bars \u0026 popovers), plus CSS paint containment \u0026 offscreen culling.\n• Stopped 60fps Virtual-DOM \u0026 Polling Re-render Storms: Capped preview animations \u0026 Animated Gradient canvas smoothly with automatic document.hidden pause, isolated hover RAF to only the hovered card (97% less React work), and added strict equality bailout on host state polling.\n• Colors \u0026 Animated Gradient Studio Optimization: Added progressive chunked loading (24 cards initial + auto/click Load More), single-pass CSS gradient thumbnails, and lower-memory 240x120 animated canvas.\n• Audio, Font Cache \u0026 AE Bridge Hygiene: Cached host fonts cleanly after first load, bounded AE ping checks on huge multi-layer selections, and fixed WebAudio/HTMLAudio buffer leaks in SFX Browser."
+    "releaseNotes":  "v2.6.0 Titles Studio + Pro Transitions \u0026 Stylize FX:\n- New Titles Studio tab (53 zero-lag procedural Title styles across Luxury \u0026 3D, Apple Smooth, Gradient Styles, Kinetic \u0026 Pop, and FX \u0026 Liquid) with live preview, installed font picker, editable multi-line text, custom HEX gradient/accent color pickers, glow/shine controls, and New Title vs Selected Text Layer targeting in AE \u0026 Premiere Pro.\n- Pro Transitions Expansion (+9 3D \u0026 Optics presets -\u003e 33 total): Optics Warp Zoom, 3D Card Flip, 3D Door Swing, Seamless 360 Spin, Curtain Split Wipe, Radial Clock Wipe, Exposure Flash Cut, Liquid Ink Wipe, and Prism RGB Slice across AE \u0026 Premiere Pro.\n- Pro FX Expansion (+8 Stylize \u0026 Color presets -\u003e 24 total): Orton Cine Glow, Duotone Grade, Tritone Stylize, Anime Speed Blur, Hand-Drawn Boil, Neon Find-Edges, Mirror Kaleidoscope, and Burn Film Vignette synced across Canvas preview, AE \u0026 Premiere Pro."
 }
