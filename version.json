@@ -1,11 +1,11 @@
 {
-    "version":  "2.6.0",
-    "name":  "Rasgulla 2.6.0 (2.0 Studio + 1.0 Classic)",
+    "version":  "2.6.1",
+    "name":  "Rasgulla 2.6.1 (2.0 Studio + 1.0 Classic)",
     "packageUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/Rasgulla_Update.zip",
     "zxpUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/main/Rasgulla.zxp",
     "backupPackageUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/Rasgulla_Update.zip",
     "backupZxpUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@main/Rasgulla.zxp",
     "updateUrl":  "https://github.com/Kairesh/MoGraphMerge.Updates/tags",
     "discordUrl":  "",
-    "releaseNotes":  "v2.6.0 Titles Studio + Pro Transitions \u0026 Stylize FX:\n- New Titles Studio tab (53 zero-lag procedural Title styles across Luxury \u0026 3D, Apple Smooth, Gradient Styles, Kinetic \u0026 Pop, and FX \u0026 Liquid) with live preview, installed font picker, editable multi-line text, custom HEX gradient/accent color pickers, glow/shine controls, and New Title vs Selected Text Layer targeting in AE \u0026 Premiere Pro.\n- Pro Transitions Expansion (+9 3D \u0026 Optics presets -\u003e 33 total): Optics Warp Zoom, 3D Card Flip, 3D Door Swing, Seamless 360 Spin, Curtain Split Wipe, Radial Clock Wipe, Exposure Flash Cut, Liquid Ink Wipe, and Prism RGB Slice across AE \u0026 Premiere Pro.\n- Pro FX Expansion (+8 Stylize \u0026 Color presets -\u003e 24 total): Orton Cine Glow, Duotone Grade, Tritone Stylize, Anime Speed Blur, Hand-Drawn Boil, Neon Find-Edges, Mirror Kaleidoscope, and Burn Film Vignette synced across Canvas preview, AE \u0026 Premiere Pro."
+    "releaseNotes":  "v2.6.1 Exact 53 AE Blueprint Titles + Unified Text+Titles Toggle:\n- Exact 53-Preset AE Blueprint Engine: Extracted active Text layers, Text Animators, Expression Selectors, keyframes, Bezier easings, Layer Styles, 3D Extrusion, and Effect parameters directly into a compact 226 KB JSON blueprint (zero .mp4 video bloat, zero unused texture bloat).\n- True Multi-Layer Card \u0026 Inspector Previews: Triple Elegant, Old Money, Smooth Opacity, Blue \u0026 Orange, 3D Text, Warp Morph \u0026 VHS cards render exact multi-line layouts, fonts, gradients, glows \u0026 hover-only zero-lag animations.\n- New Settings -\u003e Tabs \u0026 Launch Toggle: Added Text Animations + Titles switch to merge both libraries cleanly inside the single Text tab or keep Titles standalone.\n- Pro Transitions \u0026 FX: Keeps all 33 Transitions (+9 3D \u0026 Optics) and 24 FX (+8 Stylize \u0026 Color) across AE \u0026 Premiere Pro."
 }
