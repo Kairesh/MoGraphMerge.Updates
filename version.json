@@ -1,11 +1,11 @@
 {
-    "packageUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/v2.6.3/Rasgulla_Update.zip",
+    "packageUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/v2.6.4/Rasgulla_Update.zip",
     "updateUrl":  "https://github.com/Kairesh/MoGraphMerge.Updates/tags",
-    "version":  "2.6.3",
-    "backupZxpUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@v2.6.3/Rasgulla.zxp",
-    "releaseNotes":  "v2.6.3 60FPS Performance, Single-Step Updater \u0026 Premiere Pro Fixes:\n- True 60FPS Smooth Graph \u0026 Zero-Lag UI: Graph curve \u0026 preview dot now animate natively via DOM refs at 60fps with zero per-frame React re-renders; card hover animations are isolated per card (zero idle RAF or sibling re-renders); disabled per-card GPU backdrop-filter allocations inside scrollable grids for dramatically lower RAM.\n- Direct-to-Latest Single-Step Updates: Prioritizes live GitHub API manifest over stale CDN caches, tag-pins packages to @v2.6.3, syncs dual CEP extension directories, and clears ExtendScript cache on reload.\n- Premiere Pro Adjustment Layer \u0026 Editable Title Creation: Bundles adjustment.prproj so FX \u0026 Transitions with Create Adjustment Layer / Adjustment Layer automatically place and trim a clean Adjustment Layer on an upper video track; Titles create editable MOGRT clip(s) at playhead and bake blueprint motion \u0026 styling.\n\nPremiere note: Empty-selection Title creation automatically finds Premiere Pro\u0027s built-in Essential Graphics Title .mogrt (or premiere/Rasgulla_Title.mogrt).",
-    "name":  "Rasgulla 2.6.3 (2.0 Studio + 1.0 Classic)",
-    "zxpUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/v2.6.3/Rasgulla.zxp",
-    "backupPackageUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@v2.6.3/Rasgulla_Update.zip",
+    "version":  "2.6.4",
+    "backupZxpUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@v2.6.4/Rasgulla.zxp",
+    "releaseNotes":  "v2.6.4 Glass Polish, Unified Themes, Edge-Resize \u0026 Low RAM Fix:\n- Removed Redundant 0,0,0,0 Graph: Curve library now starts cleanly at linear (34 curves total) without the duplicate 0,0,0,0 preset or reset pill.\n- Fixed Black UI in Glass Themes: Dropdowns, font picker, color picker, popovers, modals \u0026 preview wells now render translucent frosted/clear/blur glass cleanly with backdrop blur.\n- Unified Saved Theme Presets + Gradient Opacity: Combined Gradient + Accent saving into a single Saved Theme Presets manager with Edit/Update, Duplicate, and Delete, plus a 10%-100% Gradient Opacity slider for softer custom ambient glows.\n- Motion Pro Edge/Corner Resize + Moveable Quick Actions: Eliminated card row gaps with dense stretching rows, added right-edge, bottom-edge \u0026 corner drag-resize handles on every panel, and made Quick Actions draggable anywhere with Icon+Text / Icon-Only / Text-Only and S/M/L sizing.\n- Smooth Click-to-Animate in Low RAM Mode: Keeps hover \u0026 background panels at 0% CPU while playing smooth 60fps single-pass previews whenever you click a preset or Replay.",
+    "name":  "Rasgulla 2.6.4 (2.0 Studio + 1.0 Classic)",
+    "zxpUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/v2.6.4/Rasgulla.zxp",
+    "backupPackageUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@v2.6.4/Rasgulla_Update.zip",
     "discordUrl":  ""
 }
