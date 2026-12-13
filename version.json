@@ -1,11 +1,11 @@
 {
-    "packageUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/v2.6.4/Rasgulla_Update.zip",
+    "packageUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/v2.6.5/Rasgulla_Update.zip",
     "updateUrl":  "https://github.com/Kairesh/MoGraphMerge.Updates/tags",
-    "version":  "2.6.4",
-    "backupZxpUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@v2.6.4/Rasgulla.zxp",
-    "releaseNotes":  "v2.6.4 Glass Polish, Unified Themes, Edge-Resize \u0026 Low RAM Fix:\n- Removed Redundant 0,0,0,0 Graph: Curve library now starts cleanly at linear (34 curves total) without the duplicate 0,0,0,0 preset or reset pill.\n- Fixed Black UI in Glass Themes: Dropdowns, font picker, color picker, popovers, modals \u0026 preview wells now render translucent frosted/clear/blur glass cleanly with backdrop blur.\n- Unified Saved Theme Presets + Gradient Opacity: Combined Gradient + Accent saving into a single Saved Theme Presets manager with Edit/Update, Duplicate, and Delete, plus a 10%-100% Gradient Opacity slider for softer custom ambient glows.\n- Motion Pro Edge/Corner Resize + Moveable Quick Actions: Eliminated card row gaps with dense stretching rows, added right-edge, bottom-edge \u0026 corner drag-resize handles on every panel, and made Quick Actions draggable anywhere with Icon+Text / Icon-Only / Text-Only and S/M/L sizing.\n- Smooth Click-to-Animate in Low RAM Mode: Keeps hover \u0026 background panels at 0% CPU while playing smooth 60fps single-pass previews whenever you click a preset or Replay.",
-    "name":  "Rasgulla 2.6.4 (2.0 Studio + 1.0 Classic)",
-    "zxpUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/v2.6.4/Rasgulla.zxp",
-    "backupPackageUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@v2.6.4/Rasgulla_Update.zip",
+    "version":  "2.6.5",
+    "backupZxpUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@v2.6.5/Rasgulla.zxp",
+    "releaseNotes":  "v2.6.5 Adobe Sync Theme + Full Low RAM Animations:\n- Added Adobe Sync Theme (Option 5): Automatically syncs with your live After Effects / Premiere Pro panel brightness palette (and updates dynamically when host brightness changes) using zero GPU blur or ambient layers for minimal RAM usage across both 2.0 \u0026 1.0.\n- Fixed Cut-Off Low RAM Mode Animations: Card hover \u0026 background panels remain silent at 0% idle CPU, while clicking any preset now starts cleanly from 0.000s on the first painted frame and plays the complete smooth animation loop cleanly so you see every frame properly.\n- Includes all v2.6.4 improvements (no duplicate 0,0,0,0 graph, translucent glass dropdowns/modals, unified Saved Theme Presets with opacity slider, Motion Pro edge/corner resizing \u0026 moveable Quick Actions).",
+    "name":  "Rasgulla 2.6.5 (2.0 Studio + 1.0 Classic)",
+    "zxpUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/v2.6.5/Rasgulla.zxp",
+    "backupPackageUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@v2.6.5/Rasgulla_Update.zip",
     "discordUrl":  ""
 }
