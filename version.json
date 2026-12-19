@@ -1,11 +1,11 @@
 {
-    "packageUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/v2.6.5/Rasgulla_Update.zip",
+    "packageUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/v2.7.0/Rasgulla_Update.zip",
     "updateUrl":  "https://github.com/Kairesh/MoGraphMerge.Updates/tags",
-    "version":  "2.6.5",
-    "backupZxpUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@v2.6.5/Rasgulla.zxp",
-    "releaseNotes":  "v2.6.5 Adobe Sync Theme + Full Low RAM Animations:\n- Added Adobe Sync Theme (Option 5): Automatically syncs with your live After Effects / Premiere Pro panel brightness palette (and updates dynamically when host brightness changes) using zero GPU blur or ambient layers for minimal RAM usage across both 2.0 \u0026 1.0.\n- Fixed Cut-Off Low RAM Mode Animations: Card hover \u0026 background panels remain silent at 0% idle CPU, while clicking any preset now starts cleanly from 0.000s on the first painted frame and plays the complete smooth animation loop cleanly so you see every frame properly.\n- Includes all v2.6.4 improvements (no duplicate 0,0,0,0 graph, translucent glass dropdowns/modals, unified Saved Theme Presets with opacity slider, Motion Pro edge/corner resizing \u0026 moveable Quick Actions).",
-    "name":  "Rasgulla 2.6.5 (2.0 Studio + 1.0 Classic)",
-    "zxpUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/v2.6.5/Rasgulla.zxp",
-    "backupPackageUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@v2.6.5/Rasgulla_Update.zip",
+    "version":  "2.7.0",
+    "backupZxpUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@v2.7.0/Rasgulla.zxp",
+    "releaseNotes":  "v2.7.0 Editorial / Scattered Word-by-Word Captions (AE + PR):\n- New Editorial / Scattered Mode in Auto Captions: Stacked word-by-word typography synchronized to spoken cues with zero-overlap vertical rhythm, horizontal scatter patterns (Editorial, Random, Alternating L/R, Diagonal, Center Stack), safe region presets, Re-roll Seed, and multi-font/multi-color emphasis.\n- Exact Word-Level Timing + Fallback: Reads Premiere Pro / Whisper / Descript word-level JSON, 1-word SRT/VTT, and WebVTT karaoke tags (\u003c00:01.24\u003e), plus smart punctuation/length-weighted timing fallback for standard sentence SRTs.\n- 4 Focused Workflow Upgrades:\n  1. Phrase Group Nulls (AE): 1 clean Null per phrase to move or scale the entire stacked block in one drag.\n  2. Subtle Polish Defaults: One-click Soft Drop Shadow, Subtle Outer Glow, or Both for instant readability.\n  3. Per-Word Click Editor: Click any word chip to toggle Highlight, override Font/Color/Scale, force a phrase break after it, or nudge In/Out timing by +/-0.05s.\n  4. Low-RAM Friendly Preview: Static 9:16 / 16:9 layout preview with zero background animation loops.\n- Premiere Pro MOGRT-per-Word Support: Stacks editable word MOGRT clips cleanly with smart video track reuse, keyframed entrances, and shadow/glow polish.",
+    "name":  "Rasgulla 2.7.0 (Editorial Captions AE + PR)",
+    "zxpUrl":  "https://raw.githubusercontent.com/Kairesh/MoGraphMerge.Updates/v2.7.0/Rasgulla.zxp",
+    "backupPackageUrl":  "https://cdn.jsdelivr.net/gh/Kairesh/MoGraphMerge.Updates@v2.7.0/Rasgulla_Update.zip",
     "discordUrl":  ""
 }
